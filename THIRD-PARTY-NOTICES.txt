@@ -1,0 +1,10 @@
+PS Boost Elements for UX Builder — Third-party notices
+
+1. Font Awesome Free Solid webfont
+
+The extended icon library uses Font Awesome Free Solid as a locally bundled
+webfont. The font is licensed under the SIL Open Font License 1.1.
+
+Project: https://fontawesome.com/
+License copy: assets/fonts/fontawesome/LICENSE.txt
+

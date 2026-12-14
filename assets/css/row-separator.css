@@ -1,0 +1,7 @@
+/* PS Boost Elements for UX Builder — Row Separator */
+
+.ps-uxb-separator { --ps-sep-height: 90px; position: relative; width: 100%; max-width: 100%; line-height: 0; overflow: hidden; }
+.ps-uxb-separator--full { width: 100%; max-width: 100%; margin-left: 0; margin-right: 0; }
+.ps-uxb-separator__svg { display: block; width: 100%; max-width: 100%; height: var(--ps-sep-height); }
+.ps-uxb-separator__svg--flip-x { transform: scaleX(-1); }
+.ps-uxb-separator__svg--flip-y { transform: scaleY(-1); }

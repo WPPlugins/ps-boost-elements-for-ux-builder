@@ -1,0 +1,7 @@
+/* PS Boost Elements for UX Builder — editor-only alignment refinements */
+
+#ux-builder .option-group-heading {
+	display: block;
+	width: 100%;
+	text-align: left;
+}

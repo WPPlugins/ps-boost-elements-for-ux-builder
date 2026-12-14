@@ -1,0 +1,238 @@
+/* PS Boost Elements for UX Builder — extended icon library.
+ *
+ * Font Awesome Free Solid is bundled locally so the extra icon classes work
+ * without a CDN and without replacing Flatsome's native icon font.
+ */
+@font-face {
+	font-family: "PS UXB Extended Icons";
+	src: url("../fonts/fontawesome/fa-solid-900.woff2") format("woff2");
+	font-weight: 900;
+	font-style: normal;
+	font-display: block;
+}
+
+body i.icon-address-book,
+body i.icon-address-card,
+body i.icon-alarm-clock,
+body i.icon-anchor,
+body i.icon-arrow-down,
+body i.icon-arrow-left,
+body i.icon-arrow-right,
+body i.icon-arrow-up,
+body i.icon-arrows-rotate,
+body i.icon-at,
+body i.icon-award,
+body i.icon-bars,
+body i.icon-bell,
+body i.icon-bolt,
+body i.icon-bookmark,
+body i.icon-briefcase,
+body i.icon-building,
+body i.icon-calendar,
+body i.icon-calendar-days,
+body i.icon-camera,
+body i.icon-cart-shopping,
+body i.icon-chart-column,
+body i.icon-chart-line,
+body i.icon-chart-pie,
+body i.icon-check,
+body i.icon-check-double,
+body i.icon-chevron-down,
+body i.icon-chevron-left,
+body i.icon-chevron-right,
+body i.icon-chevron-up,
+body i.icon-circle-check,
+body i.icon-circle-exclamation,
+body i.icon-circle-info,
+body i.icon-circle-minus,
+body i.icon-circle-plus,
+body i.icon-circle-question,
+body i.icon-circle-xmark,
+body i.icon-clipboard,
+body i.icon-cloud,
+body i.icon-code,
+body i.icon-comment,
+body i.icon-comments,
+body i.icon-compass,
+body i.icon-copy,
+body i.icon-credit-card,
+body i.icon-cube,
+body i.icon-database,
+body i.icon-desktop,
+body i.icon-download,
+body i.icon-ellipsis,
+body i.icon-ellipsis-vertical,
+body i.icon-envelope,
+body i.icon-eye,
+body i.icon-eye-slash,
+body i.icon-file,
+body i.icon-file-lines,
+body i.icon-filter,
+body i.icon-flag,
+body i.icon-folder,
+body i.icon-gear,
+body i.icon-globe,
+body i.icon-graduation-cap,
+body i.icon-hand-pointer,
+body i.icon-headphones,
+body i.icon-house,
+body i.icon-image,
+body i.icon-inbox,
+body i.icon-key,
+body i.icon-laptop,
+body i.icon-link,
+body i.icon-list,
+body i.icon-location-dot,
+body i.icon-magnet,
+body i.icon-map,
+body i.icon-map-location-dot,
+body i.icon-microphone,
+body i.icon-mobile-screen-button,
+body i.icon-money-bill,
+body i.icon-music,
+body i.icon-paper-plane,
+body i.icon-pause,
+body i.icon-pen,
+body i.icon-pencil,
+body i.icon-people-group,
+body i.icon-person,
+body i.icon-phone-volume,
+body i.icon-photo-film,
+body i.icon-print,
+body i.icon-rocket,
+body i.icon-rotate,
+body i.icon-magnifying-glass,
+body i.icon-share,
+body i.icon-shield,
+body i.icon-bag-shopping,
+body i.icon-spinner,
+body i.icon-stop,
+body i.icon-thumbs-up,
+body i.icon-ticket,
+body i.icon-trash,
+body i.icon-truck,
+body i.icon-unlock,
+body i.icon-upload,
+body i.icon-user-group,
+body i.icon-user-plus,
+body i.icon-video,
+body i.icon-wand-magic-sparkles,
+body i.icon-wifi,
+body i.icon-window-maximize,
+body i.icon-wrench,
+body i.icon-xmark {
+	font-family: "PS UXB Extended Icons" !important;
+	font-style: normal !important;
+	font-weight: 900 !important;
+}
+
+.icon-address-book::before { content: "\f2b9"; }
+.icon-address-card::before { content: "\f2bb"; }
+.icon-alarm-clock::before { content: "\f34e"; }
+.icon-anchor::before { content: "\f13d"; }
+.icon-arrow-down::before { content: "\f063"; }
+.icon-arrow-left::before { content: "\f060"; }
+.icon-arrow-right::before { content: "\f061"; }
+.icon-arrow-up::before { content: "\f062"; }
+.icon-arrows-rotate::before { content: "\f021"; }
+.icon-at::before { content: "\40"; }
+.icon-award::before { content: "\f559"; }
+.icon-bars::before { content: "\f0c9"; }
+.icon-bell::before { content: "\f0f3"; }
+.icon-bolt::before { content: "\f0e7"; }
+.icon-bookmark::before { content: "\f02e"; }
+.icon-briefcase::before { content: "\f0b1"; }
+.icon-building::before { content: "\f1ad"; }
+.icon-calendar::before { content: "\f133"; }
+.icon-calendar-days::before { content: "\f073"; }
+.icon-camera::before { content: "\f030"; }
+.icon-cart-shopping::before { content: "\f07a"; }
+.icon-chart-column::before { content: "\e0e3"; }
+.icon-chart-line::before { content: "\f201"; }
+.icon-chart-pie::before { content: "\f200"; }
+.icon-check::before { content: "\f00c"; }
+.icon-check-double::before { content: "\f560"; }
+.icon-chevron-down::before { content: "\f078"; }
+.icon-chevron-left::before { content: "\f053"; }
+.icon-chevron-right::before { content: "\f054"; }
+.icon-chevron-up::before { content: "\f077"; }
+.icon-circle-check::before { content: "\f058"; }
+.icon-circle-exclamation::before { content: "\f06a"; }
+.icon-circle-info::before { content: "\f05a"; }
+.icon-circle-minus::before { content: "\f056"; }
+.icon-circle-plus::before { content: "\f055"; }
+.icon-circle-question::before { content: "\f059"; }
+.icon-circle-xmark::before { content: "\f057"; }
+.icon-clipboard::before { content: "\f328"; }
+.icon-cloud::before { content: "\f0c2"; }
+.icon-code::before { content: "\f121"; }
+.icon-comment::before { content: "\f075"; }
+.icon-comments::before { content: "\f086"; }
+.icon-compass::before { content: "\f14e"; }
+.icon-copy::before { content: "\f0c5"; }
+.icon-credit-card::before { content: "\f09d"; }
+.icon-cube::before { content: "\f1b2"; }
+.icon-database::before { content: "\f1c0"; }
+.icon-desktop::before { content: "\f390"; }
+.icon-download::before { content: "\f019"; }
+.icon-ellipsis::before { content: "\f141"; }
+.icon-ellipsis-vertical::before { content: "\f142"; }
+.icon-envelope::before { content: "\f0e0"; }
+.icon-eye::before { content: "\f06e"; }
+.icon-eye-slash::before { content: "\f070"; }
+.icon-file::before { content: "\f15b"; }
+.icon-file-lines::before { content: "\f15c"; }
+.icon-filter::before { content: "\f0b0"; }
+.icon-flag::before { content: "\f024"; }
+.icon-folder::before { content: "\f07b"; }
+.icon-gear::before { content: "\f013"; }
+.icon-globe::before { content: "\f0ac"; }
+.icon-graduation-cap::before { content: "\f19d"; }
+.icon-hand-pointer::before { content: "\f25a"; }
+.icon-headphones::before { content: "\f025"; }
+.icon-house::before { content: "\f015"; }
+.icon-image::before { content: "\f03e"; }
+.icon-inbox::before { content: "\f01c"; }
+.icon-key::before { content: "\f084"; }
+.icon-laptop::before { content: "\f109"; }
+.icon-link::before { content: "\f0c1"; }
+.icon-list::before { content: "\f03a"; }
+.icon-location-dot::before { content: "\f3c5"; }
+.icon-magnet::before { content: "\f076"; }
+.icon-map::before { content: "\f279"; }
+.icon-map-location-dot::before { content: "\f5a0"; }
+.icon-microphone::before { content: "\f130"; }
+.icon-mobile-screen-button::before { content: "\f3cd"; }
+.icon-money-bill::before { content: "\f0d6"; }
+.icon-music::before { content: "\f001"; }
+.icon-paper-plane::before { content: "\f1d8"; }
+.icon-pause::before { content: "\f04c"; }
+.icon-pen::before { content: "\f304"; }
+.icon-pencil::before { content: "\f303"; }
+.icon-people-group::before { content: "\e533"; }
+.icon-person::before { content: "\f183"; }
+.icon-phone-volume::before { content: "\f2a0"; }
+.icon-photo-film::before { content: "\f87c"; }
+.icon-print::before { content: "\f02f"; }
+.icon-rocket::before { content: "\f135"; }
+.icon-rotate::before { content: "\f2f1"; }
+.icon-magnifying-glass::before { content: "\f002"; }
+.icon-share::before { content: "\f064"; }
+.icon-shield::before { content: "\f132"; }
+.icon-bag-shopping::before { content: "\f290"; }
+.icon-spinner::before { content: "\f110"; }
+.icon-stop::before { content: "\f04d"; }
+.icon-thumbs-up::before { content: "\f164"; }
+.icon-ticket::before { content: "\f145"; }
+.icon-trash::before { content: "\f1f8"; }
+.icon-truck::before { content: "\f0d1"; }
+.icon-unlock::before { content: "\f09c"; }
+.icon-upload::before { content: "\f093"; }
+.icon-user-group::before { content: "\f500"; }
+.icon-user-plus::before { content: "\f234"; }
+.icon-video::before { content: "\f03d"; }
+.icon-wand-magic-sparkles::before { content: "\e2ca"; }
+.icon-wifi::before { content: "\f1eb"; }
+.icon-window-maximize::before { content: "\f2d0"; }
+.icon-wrench::before { content: "\f0ad"; }
+.icon-xmark::before { content: "\f00d"; }

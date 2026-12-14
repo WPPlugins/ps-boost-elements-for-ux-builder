@@ -1,0 +1,13 @@
+<svg width="640" height="360" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Commerce element preview">
+  <defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#ff5d67"/><stop offset="1" stop-color="#ffab4c"/></linearGradient></defs>
+  <rect width="640" height="360" rx="28" fill="#fff7f2"/>
+  <rect x="32" y="32" width="576" height="296" rx="22" fill="url(#g)"/>
+  <rect x="68" y="74" width="154" height="28" rx="14" fill="#fff" fill-opacity=".28"/>
+  <text x="68" y="94" fill="#fff" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2">PS UX BUILDER</text>
+  <rect x="68" y="132" width="252" height="148" rx="18" fill="#fff" fill-opacity=".96"/>
+  <rect x="92" y="156" width="64" height="64" rx="14" fill="#ffe4d1"/>
+  <path d="M104 178h40l-4 30h-28z" fill="#ff6c63"/><path d="M112 176c0-13 20-13 20 0" fill="none" stroke="#ff6c63" stroke-width="6" stroke-linecap="round"/>
+  <rect x="174" y="160" width="110" height="14" rx="7" fill="#24334a" fill-opacity=".88"/><rect x="174" y="188" width="78" height="11" rx="5.5" fill="#aeb8c5"/><rect x="174" y="222" width="72" height="20" rx="10" fill="#ff6c63"/>
+  <text x="350" y="180" fill="#fff" font-family="Arial, sans-serif" font-size="34" font-weight="700">Commerce</text>
+  <text x="350" y="214" fill="#fff" font-family="Arial, sans-serif" font-size="18" fill-opacity=".86">Sales, products &amp; urgency</text>
+</svg>

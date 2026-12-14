@@ -1,0 +1,24 @@
+/* PS Boost Elements for UX Builder — Expandable Section */
+
+.ps-uxb-expandable { --ps-ex-height: 160px; --ps-ex-fade: #fff; --ps-ex-accent: #446084; --ps-ex-duration: 400ms; }
+.ps-uxb-expandable__body { position: relative; max-height: var(--ps-ex-height); overflow: hidden; transition: max-height var(--ps-ex-duration) cubic-bezier(.4, 0, .2, 1); }
+.ps-uxb-expandable.is-open .ps-uxb-expandable__body { max-height: none; }
+.ps-uxb-expandable__mask { display: none; }
+.ps-uxb-expandable--fade .ps-uxb-expandable__mask { display: block; position: absolute; left: 0; right: 0; bottom: 0; height: 80px; pointer-events: none; background: linear-gradient(to bottom, rgba(255, 255, 255, 0), var(--ps-ex-fade)); transition: opacity .3s ease; }
+.ps-uxb-expandable.is-open .ps-uxb-expandable__mask { opacity: 0; }
+.ps-uxb-expandable__action { margin-top: 12px; }
+.ps-uxb-expandable--align-center .ps-uxb-expandable__action { text-align: center; }
+.ps-uxb-expandable--align-right .ps-uxb-expandable__action { text-align: right; }
+.ps-uxb-expandable__button { display: inline-flex; align-items: center; gap: 8px; padding: 0; border: 0; background: none; color: var(--ps-ex-accent); font: inherit; font-weight: 700; cursor: pointer; }
+.ps-uxb-expandable--btn-solid .ps-uxb-expandable__button { padding: .6em 1.5em; border-radius: 999px; background: var(--ps-ex-accent); color: #fff; }
+.ps-uxb-expandable--btn-outline .ps-uxb-expandable__button { padding: .55em 1.45em; border: 2px solid var(--ps-ex-accent); border-radius: 999px; }
+.ps-uxb-expandable__arrow { width: 8px; height: 8px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg) translate(-2px, -2px); transition: transform .3s ease; }
+.ps-uxb-expandable.is-open .ps-uxb-expandable__arrow { transform: rotate(-135deg) translate(-2px, -2px); }
+
+@media (prefers-reduced-motion: reduce) {
+	.ps-uxb-expandable__body, .ps-uxb-expandable__arrow { transition: none; }
+}
+
+/* Trong trình dựng: mở sẵn, không giới hạn chiều cao. */
+.ps-uxb-expandable--builder .ps-uxb-expandable__body { max-height: none; }
+.ps-uxb-expandable--builder .ps-uxb-expandable__mask { display: none; }

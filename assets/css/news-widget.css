@@ -1,0 +1,52 @@
+/* PS Boost Elements for UX Builder — Newspaper Sidebar Widget */
+
+.ps-uxb-newswidget { --ps-nw-accent: #446084; --ps-nw-radius: 8px; --ps-nw-pad: 20px; --ps-nw-cols: 2; padding: var(--ps-nw-pad); background: var(--ps-nw-bg, transparent); border-radius: var(--ps-nw-radius); }
+.ps-uxb-newswidget--box-plain { padding: 0; background: none; }
+.ps-uxb-newswidget--box-card { background: var(--ps-nw-bg, #fff); box-shadow: 0 8px 26px rgba(15, 27, 43, .08); }
+.ps-uxb-newswidget--box-border { border: 1px solid rgba(15, 27, 43, .12); }
+.ps-uxb-newswidget--box-fill { background: var(--ps-nw-bg, rgba(68, 96, 132, .07)); }
+.ps-uxb-newswidget .ps-uxb-post-heading { --ps-post-accent: var(--ps-nw-accent); font-size: var(--ps-nw-heading-size, 1.02rem); }
+.ps-uxb-newswidget__text { margin: 0 0 .9em; font-size: .92rem; line-height: 1.6; opacity: .85; }
+
+/* Newsletter */
+.ps-uxb-newswidget--newsletter .ps-uxb-newswidget__body { display: flex; flex-direction: column; gap: 12px; }
+.ps-uxb-newswidget--newsletter .ps-uxb-newswidget__text,
+.ps-uxb-newswidget--newsletter .ps-uxb-newswidget__form,
+.ps-uxb-newswidget--newsletter .ps-uxb-newswidget__note { margin: 0; }
+.ps-uxb-newswidget__form { display: flex; gap: 8px; }
+.ps-uxb-newswidget__form--stack { flex-direction: column; }
+.ps-uxb-newswidget__input,
+.ps-uxb-newswidget__button { box-sizing: border-box; height: 40px; min-height: 40px; line-height: 1.2; }
+.ps-uxb-newswidget__input { flex: 1 1 auto; min-width: 0; width: 100%; padding: .7em .9em; border: 1px solid rgba(15, 27, 43, .18); border-radius: 5px; background: #fff; font: inherit; font-size: .92rem; }
+.ps-uxb-newswidget__input:focus { outline: none; border-color: var(--ps-nw-accent); box-shadow: 0 0 0 3px rgba(68, 96, 132, .15); }
+.ps-uxb-newswidget__button { flex: 0 0 auto; padding: .7em 1.5em; border: 0; border-radius: 5px; background: var(--ps-nw-accent); color: #fff; font: inherit; font-weight: 700; cursor: pointer; transition: filter .2s ease; }
+.ps-uxb-newswidget__button:hover { filter: brightness(1.1); }
+.ps-uxb-newswidget__note { margin: .7em 0 0; font-size: .78rem; opacity: .7; }
+.ps-uxb-newswidget__note--warn { color: #b34747; opacity: 1; }
+
+/* Quảng cáo */
+.ps-uxb-newswidget__adlabel { display: block; margin-bottom: .5em; font-size: .68rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; opacity: .55; }
+.ps-uxb-newswidget__adlink { display: block; line-height: 0; }
+.ps-uxb-newswidget__adimage { display: block; width: 100%; height: auto; border-radius: 5px; }
+.ps-uxb-newswidget__adcode { line-height: 0; }
+.ps-uxb-newswidget__adcode img { max-width: 100%; height: auto; }
+
+/* Mạng xã hội */
+.ps-uxb-newswidget__socials { display: grid; gap: 10px; }
+.ps-uxb-newswidget__socials--grid { grid-template-columns: repeat(var(--ps-nw-cols), minmax(0, 1fr)); }
+.ps-uxb-newswidget__socials--list { grid-template-columns: minmax(0, 1fr); }
+.ps-uxb-newswidget__social { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 6px; background: var(--ps-nw-brand, var(--ps-nw-accent)); color: #fff; text-decoration: none; transition: transform .25s ease, filter .25s ease; }
+.ps-uxb-newswidget__social:hover { transform: translateY(-2px); filter: brightness(1.08); color: #fff; }
+.ps-uxb-newswidget__icon { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 50%; background: rgba(255, 255, 255, .18); font-size: 15px; line-height: 1; }
+.ps-uxb-newswidget__initial { font-weight: 700; }
+.ps-uxb-newswidget__info { display: flex; flex-direction: column; min-width: 0; line-height: 1.25; }
+.ps-uxb-newswidget__count { font-size: 1.02rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.ps-uxb-newswidget__network { font-size: .72rem; opacity: .85; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+@media (max-width: 549px) {
+	.ps-uxb-newswidget__form--inline { flex-direction: column; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.ps-uxb-newswidget__social { transition: none; }
+}

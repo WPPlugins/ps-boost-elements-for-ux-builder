@@ -1,0 +1,33 @@
+/* PS Boost Elements for UX Builder — Ribbon */
+
+.ps-uxb-ribbon { --ps-ribbon-bg: #d64545; --ps-ribbon-color: #fff; --ps-ribbon-size: 13px; --ps-ribbon-radius: 8px; position: relative; border-radius: var(--ps-ribbon-radius); overflow: hidden; }
+.ps-uxb-ribbon__image { display: block; width: 100%; height: auto; }
+.ps-uxb-ribbon__content { position: relative; }
+.ps-uxb-ribbon__tag { position: absolute; z-index: 2; background: var(--ps-ribbon-bg); color: var(--ps-ribbon-color); font-size: var(--ps-ribbon-size); font-weight: 700; line-height: 1; letter-spacing: .04em; text-transform: uppercase; white-space: nowrap; }
+/* Chéo góc */
+.ps-uxb-ribbon--corner .ps-uxb-ribbon__tag { top: 0; width: 190px; padding: 7px 0; text-align: center; }
+.ps-uxb-ribbon--corner.ps-uxb-ribbon--top-right .ps-uxb-ribbon__tag { right: 0; transform: translate(31%, 46%) rotate(45deg); }
+.ps-uxb-ribbon--corner.ps-uxb-ribbon--top-left .ps-uxb-ribbon__tag { left: 0; transform: translate(-31%, 46%) rotate(-45deg); }
+.ps-uxb-ribbon--corner.ps-uxb-ribbon--bottom-right .ps-uxb-ribbon__tag { top: auto; bottom: 0; right: 0; transform: translate(31%, -46%) rotate(-45deg); }
+.ps-uxb-ribbon--corner.ps-uxb-ribbon--bottom-left .ps-uxb-ribbon__tag { top: auto; bottom: 0; left: 0; transform: translate(-31%, -46%) rotate(45deg); }
+
+/* Cờ đuôi nheo */
+.ps-uxb-ribbon--flag .ps-uxb-ribbon__tag { padding: 8px 16px 8px 12px; clip-path: polygon(0 0, 100% 0, calc(100% - 12px) 50%, 100% 100%, 0 100%); }
+.ps-uxb-ribbon--flag.ps-uxb-ribbon--top-left .ps-uxb-ribbon__tag { top: 14px; left: 0; }
+.ps-uxb-ribbon--flag.ps-uxb-ribbon--top-right .ps-uxb-ribbon__tag { top: 14px; right: 0; clip-path: polygon(12px 0, 100% 0, 100% 100%, 12px 100%, 0 50%); padding: 8px 12px 8px 20px; }
+.ps-uxb-ribbon--flag.ps-uxb-ribbon--bottom-left .ps-uxb-ribbon__tag { bottom: 14px; left: 0; }
+.ps-uxb-ribbon--flag.ps-uxb-ribbon--bottom-right .ps-uxb-ribbon__tag { bottom: 14px; right: 0; clip-path: polygon(12px 0, 100% 0, 100% 100%, 12px 100%, 0 50%); padding: 8px 12px 8px 20px; }
+
+/* Dải ngang */
+.ps-uxb-ribbon--strip .ps-uxb-ribbon__tag { left: 0; right: 0; padding: 8px 14px; text-align: center; }
+.ps-uxb-ribbon--strip.ps-uxb-ribbon--top-left .ps-uxb-ribbon__tag,
+.ps-uxb-ribbon--strip.ps-uxb-ribbon--top-right .ps-uxb-ribbon__tag { top: 0; }
+.ps-uxb-ribbon--strip.ps-uxb-ribbon--bottom-left .ps-uxb-ribbon__tag,
+.ps-uxb-ribbon--strip.ps-uxb-ribbon--bottom-right .ps-uxb-ribbon__tag { bottom: 0; }
+
+/* Huy hiệu tròn */
+.ps-uxb-ribbon--badge .ps-uxb-ribbon__tag { display: flex; align-items: center; justify-content: center; width: 62px; height: 62px; padding: 6px; border-radius: 50%; text-align: center; white-space: normal; }
+.ps-uxb-ribbon--badge.ps-uxb-ribbon--top-right .ps-uxb-ribbon__tag { top: 12px; right: 12px; }
+.ps-uxb-ribbon--badge.ps-uxb-ribbon--top-left .ps-uxb-ribbon__tag { top: 12px; left: 12px; }
+.ps-uxb-ribbon--badge.ps-uxb-ribbon--bottom-right .ps-uxb-ribbon__tag { bottom: 12px; right: 12px; }
+.ps-uxb-ribbon--badge.ps-uxb-ribbon--bottom-left .ps-uxb-ribbon__tag { bottom: 12px; left: 12px; }

@@ -1,0 +1,627 @@
+/* PS Boost Elements for UX Builder — WooCommerce Sale Countdown. */
+
+.ps-uxb-sale-countdown {
+	--ps-sc-accent: #d64545;
+	--ps-sc-bg: #fff8f6;
+	--ps-sc-color: #1c2738;
+	--ps-sc-radius: 22px;
+	container-name: ps-sale-countdown;
+	container-type: inline-size;
+	position: relative;
+	display: flex;
+	align-items: stretch;
+	width: 100%;
+	max-width: none;
+	box-sizing: border-box;
+	min-height: 220px;
+	overflow: hidden;
+	border: 1px solid color-mix(in srgb, var(--ps-sc-accent) 22%, #fff);
+	border-radius: var(--ps-sc-radius);
+	background: var(--ps-sc-bg);
+	box-shadow: 0 18px 48px rgba(31, 43, 67, .1);
+	color: var(--ps-sc-color);
+}
+
+.ps-uxb-sale-countdown::after {
+	position: absolute;
+	right: -70px;
+	bottom: -90px;
+	width: 210px;
+	height: 210px;
+	border: 1px solid color-mix(in srgb, var(--ps-sc-accent) 20%, transparent);
+	border-radius: 50% !important;
+	content: "";
+	pointer-events: none;
+}
+
+.ps-uxb-sale-countdown__product {
+	display: flex;
+	flex: 0 0 31%;
+	flex-direction: column;
+	justify-content: flex-end;
+	min-width: 0;
+	background: #fff;
+}
+
+.ps-uxb-sale-countdown__product-image,
+.ps-uxb-sale-countdown__product-image a {
+	display: block;
+	min-height: 0;
+	height: auto;
+	aspect-ratio: 4 / 3;
+	overflow: hidden;
+	background: #f5f6f8;
+}
+
+.ps-uxb-sale-countdown__product-image img {
+	display: block;
+	width: 100% !important;
+	max-width: none;
+	height: 100% !important;
+	max-height: none;
+	object-fit: contain !important;
+	object-position: center center;
+}
+
+.ps-uxb-sale-countdown__product-meta {
+	display: grid;
+	gap: 5px;
+	padding: 14px 18px 16px;
+}
+
+.ps-uxb-sale-countdown__product-kicker,
+.ps-uxb-sale-countdown__label {
+	font-size: 10px;
+	font-weight: 700;
+	letter-spacing: .14em;
+	line-height: 1.2;
+	text-transform: uppercase;
+}
+
+.ps-uxb-sale-countdown__product-kicker {
+	color: var(--ps-sc-accent);
+}
+
+.ps-uxb-sale-countdown__product-name {
+	display: -webkit-box;
+	overflow: hidden;
+	font-size: var(--ps-sc-product-title-size, 14px);
+	font-weight: 700;
+	line-height: 1.35;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 2;
+}
+
+.ps-uxb-sale-countdown__price {
+	font-size: 14px;
+	font-weight: 700;
+	color: var(--ps-sc-accent);
+}
+
+.ps-uxb-sale-countdown__price del {
+	margin-right: 5px;
+	font-size: 11px;
+	font-weight: 500;
+	opacity: .55;
+}
+
+.ps-uxb-sale-countdown__price ins {
+	text-decoration: none;
+}
+
+.ps-uxb-sale-countdown__body {
+	position: relative;
+	z-index: 1;
+	display: flex;
+	flex: 1 1 auto;
+	flex-direction: column;
+	justify-content: center;
+	min-width: 0;
+	padding: 30px 34px;
+}
+
+.ps-uxb-sale-countdown__copy {
+	max-width: 600px;
+}
+
+.ps-uxb-sale-countdown__label {
+	display: inline-flex;
+	align-items: center;
+	gap: 7px;
+	margin-bottom: 10px;
+	color: var(--ps-sc-accent);
+}
+
+.ps-uxb-sale-countdown__label::before {
+	display: inline-block;
+	width: 22px;
+	height: 2px;
+	border-radius: 99px;
+	background: var(--ps-sc-accent);
+	content: "";
+}
+
+.ps-uxb-sale-countdown__title {
+	margin: 0;
+	font-size: var(--ps-sc-title-size, clamp(1.45rem, 3vw, 2.35rem));
+	font-weight: 700;
+	letter-spacing: -.025em;
+	line-height: 1.08;
+	color: var(--ps-sc-color);
+}
+
+.ps-uxb-sale-countdown__subtitle {
+	max-width: 560px;
+	margin: 10px 0 18px;
+	font-size: 14px;
+	line-height: 1.55;
+	opacity: .72;
+}
+
+.ps-uxb-sale-countdown__timer {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 8px;
+	max-width: 450px;
+}
+
+.ps-uxb-sale-countdown__unit {
+	display: grid;
+	justify-items: center;
+	gap: 5px;
+	min-width: 0;
+	padding: 11px 6px 10px;
+	border: 1px solid rgba(28, 39, 56, .08);
+	border-radius: 12px;
+	background: rgba(255, 255, 255, .78);
+	box-shadow: 0 7px 18px rgba(31, 43, 67, .05);
+	text-align: center;
+}
+
+.ps-uxb-sale-countdown__value {
+	font-size: clamp(1.25rem, 3vw, 1.85rem);
+	font-variant-numeric: tabular-nums;
+	font-weight: 700;
+	letter-spacing: -.03em;
+	line-height: 1;
+	color: var(--ps-sc-color);
+}
+
+.ps-uxb-sale-countdown__unit-label {
+	font-size: 10px;
+	font-weight: 700;
+	letter-spacing: .08em;
+	line-height: 1.2;
+	text-transform: uppercase;
+	opacity: .58;
+}
+
+.ps-uxb-sale-countdown__expired,
+.ps-uxb-sale-countdown__notice {
+	display: none;
+	margin: 15px 0 0;
+	font-size: 13px;
+	font-weight: 700;
+	color: var(--ps-sc-accent);
+}
+
+.ps-uxb-sale-countdown.is-expired .ps-uxb-sale-countdown__timer {
+	display: none;
+}
+
+.ps-uxb-sale-countdown.is-expired .ps-uxb-sale-countdown__expired,
+.ps-uxb-sale-countdown--empty .ps-uxb-sale-countdown__notice {
+	display: block;
+}
+
+.ps-uxb-sale-countdown__action {
+	margin-top: 18px;
+}
+
+.ps-uxb-sale-countdown__button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 42px;
+	padding: 10px 18px;
+	border: 1px solid var(--ps-sc-accent);
+	border-radius: 999px;
+	background: var(--ps-sc-accent);
+	box-shadow: 0 9px 18px color-mix(in srgb, var(--ps-sc-accent) 26%, transparent);
+	color: #fff;
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: .02em;
+	line-height: 1.2;
+	text-decoration: none;
+	transition: transform .25s ease, box-shadow .25s ease, background-color .25s ease;
+}
+
+a.ps-uxb-sale-countdown__button:hover,
+a.ps-uxb-sale-countdown__button:focus-visible {
+	transform: translateY(-2px);
+	box-shadow: 0 12px 24px color-mix(in srgb, var(--ps-sc-accent) 35%, transparent);
+	color: #fff;
+}
+
+.ps-uxb-sale-countdown--products {
+	display: block;
+	width: 100%;
+	max-width: none;
+	min-height: 0;
+	padding: 28px;
+	border-radius: var(--ps-sc-radius);
+}
+
+.ps-uxb-sale-countdown__products-header {
+	display: flex;
+	align-items: flex-end;
+	justify-content: space-between;
+	gap: 20px;
+	margin-bottom: 22px;
+}
+
+.ps-uxb-sale-countdown__header-tools {
+	display: flex;
+	align-items: center;
+	justify-content: flex-end;
+	flex: 0 0 auto;
+	gap: 16px;
+}
+
+.ps-uxb-sale-countdown__header-timer {
+	display: block;
+}
+
+.ps-uxb-sale-countdown__header-timer .ps-uxb-sale-countdown__timer {
+	grid-template-columns: repeat(4, minmax(52px, 1fr));
+	min-width: 245px;
+	max-width: none;
+}
+
+.ps-uxb-sale-countdown__header-timer .ps-uxb-sale-countdown__unit {
+	padding: 8px 5px 7px;
+	border-radius: 10px;
+}
+
+.ps-uxb-sale-countdown__header-timer .ps-uxb-sale-countdown__value {
+	font-size: 1.1rem;
+}
+
+.ps-uxb-sale-countdown__header-timer .ps-uxb-sale-countdown__unit-label {
+	font-size: 8px;
+}
+
+.ps-uxb-sale-countdown__header-timer .ps-uxb-sale-countdown__expired {
+	display: none;
+	margin: 0;
+}
+
+.ps-uxb-sale-countdown--products.is-expired .ps-uxb-sale-countdown__header-timer .ps-uxb-sale-countdown__timer {
+	display: none;
+}
+
+.ps-uxb-sale-countdown--products.is-expired .ps-uxb-sale-countdown__header-timer .ps-uxb-sale-countdown__expired {
+	display: block;
+}
+
+.ps-uxb-sale-countdown--products .ps-uxb-sale-countdown__subtitle {
+	margin-bottom: 0;
+}
+
+.ps-uxb-sale-countdown__slider-controls {
+	display: flex;
+	align-items: center;
+	flex: 0 0 auto;
+	gap: 8px;
+}
+
+.ps-uxb-sale-countdown__slider-button {
+	display: inline-flex;
+	flex: 0 0 44px !important;
+	align-items: center;
+	justify-content: center;
+	width: 44px !important;
+	min-width: 44px !important;
+	max-width: 44px !important;
+	height: 44px !important;
+	min-height: 44px !important;
+	max-height: 44px !important;
+	aspect-ratio: 1 / 1;
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+	appearance: none;
+	border: 1px solid color-mix(in srgb, var(--ps-sc-accent) 24%, #fff);
+	border-radius: 50% !important;
+	background: #fff;
+	box-shadow: 0 8px 18px rgba(31, 43, 67, .08);
+	color: var(--ps-sc-accent);
+	cursor: pointer;
+	font-size: 18px;
+	font-weight: 700;
+	line-height: 1;
+	transition: transform .25s ease, background-color .25s ease, color .25s ease;
+}
+
+.ps-uxb-sale-countdown__slider-button i {
+	display: block;
+	font-size: .9rem;
+	line-height: 1;
+}
+
+.ps-uxb-sale-countdown__slider-button:hover:not(:disabled),
+.ps-uxb-sale-countdown__slider-button:focus-visible:not(:disabled) {
+	transform: translateY(-2px) scale(1.04);
+	background: var(--ps-sc-accent);
+	color: #fff;
+}
+
+.ps-uxb-sale-countdown__slider-button:disabled {
+	opacity: .35;
+	pointer-events: none;
+	cursor: default;
+}
+
+.ps-uxb-sale-countdown__products-track {
+	display: grid;
+	grid-template-columns: repeat(var(--ps-sc-columns, 3), minmax(0, 1fr));
+	gap: 16px;
+}
+
+.ps-uxb-sale-countdown--slider .ps-uxb-sale-countdown__products-track {
+	display: flex;
+	overflow-x: auto;
+	gap: 16px;
+	scroll-behavior: smooth;
+	scroll-snap-type: x mandatory;
+	-ms-overflow-style: none;
+	scrollbar-width: none;
+}
+
+.ps-uxb-sale-countdown--slider .ps-uxb-sale-countdown__products-track::-webkit-scrollbar {
+	display: none;
+}
+
+.ps-uxb-sale-countdown--slider .ps-uxb-sale-countdown__product-card {
+	flex: 0 0 calc((100% - ((var(--ps-sc-columns, 3) - 1) * 16px)) / var(--ps-sc-columns, 3));
+	scroll-snap-align: start;
+}
+
+.ps-uxb-sale-countdown__product-card {
+	display: flex;
+	min-width: 0;
+	flex-direction: column;
+	overflow: hidden;
+	border: 1px solid rgba(28, 39, 56, .09);
+	border-radius: 16px;
+	background: #fff;
+	box-shadow: 0 10px 24px rgba(31, 43, 67, .07);
+}
+
+.ps-uxb-sale-countdown__product-card-image,
+.ps-uxb-sale-countdown__product-card-image a {
+	display: block;
+	aspect-ratio: 1 / 1;
+	overflow: hidden;
+	background: #f5f6f8;
+}
+
+.ps-uxb-sale-countdown__product-card-image img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+	object-position: center;
+	transition: transform .35s ease;
+}
+
+.ps-uxb-sale-countdown__product-card:hover .ps-uxb-sale-countdown__product-card-image img {
+	transform: scale(1.04);
+}
+
+.ps-uxb-sale-countdown__product-card-body {
+	display: flex;
+	flex: 1 1 auto;
+	min-width: 0;
+	flex-direction: column;
+	padding: 16px;
+}
+
+.ps-uxb-sale-countdown__product-card-name {
+	min-height: 2.7em;
+	margin: 7px 0 5px;
+	font-size: var(--ps-sc-product-title-size, 15px);
+	font-weight: 700;
+	line-height: 1.35;
+	text-wrap: balance;
+}
+
+.ps-uxb-sale-countdown__product-card-name a {
+	color: var(--ps-sc-color);
+	text-decoration: none;
+}
+
+.ps-uxb-sale-countdown__product-card-name a:hover,
+.ps-uxb-sale-countdown__product-card-name a:focus-visible {
+	color: var(--ps-sc-accent);
+}
+
+.ps-uxb-sale-countdown__product-card .ps-uxb-sale-countdown__price {
+	margin-bottom: 13px;
+}
+
+.ps-uxb-sale-countdown__product-card .ps-uxb-sale-countdown__button {
+	width: 100%;
+	margin-top: auto;
+}
+
+.ps-uxb-sale-countdown--inline {
+	min-height: 0;
+	align-items: center;
+	border-radius: calc(var(--ps-sc-radius) * .75);
+}
+
+.ps-uxb-sale-countdown--inline .ps-uxb-sale-countdown__body {
+	display: grid;
+	grid-template-columns: minmax(180px, 1fr) minmax(260px, 1.35fr) auto;
+	align-items: center;
+	gap: 22px;
+	padding: 22px 28px;
+}
+
+.ps-uxb-sale-countdown--inline .ps-uxb-sale-countdown__subtitle {
+	margin-bottom: 0;
+}
+
+.ps-uxb-sale-countdown--inline .ps-uxb-sale-countdown__timer {
+	max-width: none;
+}
+
+.ps-uxb-sale-countdown--inline .ps-uxb-sale-countdown__action {
+	margin-top: 0;
+}
+
+.ps-uxb-sale-countdown--minimal {
+	min-height: 0;
+	border-width: 0 0 1px;
+	border-radius: 0;
+	background: transparent;
+	box-shadow: none;
+}
+
+.ps-uxb-sale-countdown--minimal::after {
+	display: none;
+}
+
+.ps-uxb-sale-countdown--minimal .ps-uxb-sale-countdown__body {
+	padding: 20px 0;
+}
+
+.ps-uxb-sale-countdown--minimal .ps-uxb-sale-countdown__unit {
+	border-radius: 8px;
+	background: var(--ps-sc-bg);
+	box-shadow: none;
+}
+
+/* Respond to the element's actual Builder column, not only the viewport. */
+@container ps-sale-countdown (max-width: 680px) {
+	.ps-uxb-sale-countdown__product-image,
+	.ps-uxb-sale-countdown__product-image a {
+		height: clamp(112px, 24cqw, 152px);
+	}
+
+	.ps-uxb-sale-countdown--inline .ps-uxb-sale-countdown__body {
+		display: flex;
+		flex-direction: column;
+		gap: 0;
+		padding: 24px 20px 26px;
+	}
+
+	.ps-uxb-sale-countdown--inline .ps-uxb-sale-countdown__timer {
+		width: 100%;
+	}
+
+	.ps-uxb-sale-countdown--inline .ps-uxb-sale-countdown__action {
+		margin-top: 18px;
+	}
+}
+
+@media (max-width: 1023px) {
+	.ps-uxb-sale-countdown--products .ps-uxb-sale-countdown__products-track {
+		grid-template-columns: repeat(var(--ps-sc-columns-tab, 2), minmax(0, 1fr));
+	}
+
+	.ps-uxb-sale-countdown--slider .ps-uxb-sale-countdown__product-card {
+		flex-basis: calc((100% - ((var(--ps-sc-columns-tab, 2) - 1) * 16px)) / var(--ps-sc-columns-tab, 2));
+	}
+}
+
+@media (max-width: 767px) {
+	.ps-uxb-sale-countdown {
+		flex-direction: column;
+	}
+
+	.ps-uxb-sale-countdown__product {
+		flex-basis: auto;
+		flex-direction: row;
+		align-items: center;
+	}
+
+	.ps-uxb-sale-countdown__product-image,
+	.ps-uxb-sale-countdown__product-image a {
+		flex: 0 0 112px;
+		width: 112px;
+		min-width: 112px;
+		height: 112px;
+		aspect-ratio: 1 / 1;
+	}
+
+	.ps-uxb-sale-countdown__product-image a {
+		width: 100%;
+		min-width: 0;
+		aspect-ratio: auto;
+	}
+
+	.ps-uxb-sale-countdown__product-meta {
+		padding: 15px 16px;
+	}
+
+	.ps-uxb-sale-countdown__body {
+		padding: 24px 20px 26px;
+	}
+
+	.ps-uxb-sale-countdown--inline .ps-uxb-sale-countdown__body {
+		display: flex;
+		gap: 0;
+		padding: 24px 20px 26px;
+	}
+
+	.ps-uxb-sale-countdown--inline .ps-uxb-sale-countdown__timer {
+		width: 100%;
+	}
+
+	.ps-uxb-sale-countdown--inline .ps-uxb-sale-countdown__action {
+		margin-top: 18px;
+	}
+
+	.ps-uxb-sale-countdown--products {
+		padding: 22px 18px;
+	}
+
+	.ps-uxb-sale-countdown__products-header {
+		align-items: flex-start;
+		flex-direction: column;
+		gap: 15px;
+		margin-bottom: 18px;
+	}
+
+	.ps-uxb-sale-countdown__header-tools {
+		align-items: flex-start;
+		justify-content: space-between;
+		width: 100%;
+	}
+
+	.ps-uxb-sale-countdown__header-timer {
+		align-items: flex-start;
+	}
+
+	.ps-uxb-sale-countdown__header-timer .ps-uxb-sale-countdown__timer {
+		width: 100%;
+		min-width: 0;
+	}
+
+	.ps-uxb-sale-countdown--products .ps-uxb-sale-countdown__products-track {
+		grid-template-columns: repeat(var(--ps-sc-columns-mob, 1), minmax(0, 1fr));
+	}
+
+	.ps-uxb-sale-countdown--slider .ps-uxb-sale-countdown__product-card {
+		flex-basis: calc((100% - ((var(--ps-sc-columns-mob, 1) - 1) * 16px)) / var(--ps-sc-columns-mob, 1));
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.ps-uxb-sale-countdown__button {
+		transition: none;
+	}
+}

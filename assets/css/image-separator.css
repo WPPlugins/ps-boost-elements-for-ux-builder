@@ -1,0 +1,23 @@
+/* PS Boost Elements for UX Builder — Image Separator */
+
+.ps-uxb-imgsep { --ps-is-width: 120px; --ps-is-height: 40px; --ps-is-line: #e2e6ec; --ps-is-style: solid; --ps-is-gap: 16px; --ps-is-opacity: 1; display: flex; align-items: center; gap: var(--ps-is-gap); }
+.ps-uxb-imgsep--align-center { justify-content: center; }
+.ps-uxb-imgsep--align-right { justify-content: flex-end; }
+.ps-uxb-imgsep__line { flex: 1 1 auto; height: 0; border-top: 1px var(--ps-is-style) var(--ps-is-line); }
+.ps-uxb-imgsep__media { flex: 0 0 auto; line-height: 0; opacity: var(--ps-is-opacity); }
+.ps-uxb-imgsep__image { display: block; width: var(--ps-is-width); height: auto; max-width: 100%; }
+.ps-uxb-imgsep--single { display: block; }
+.ps-uxb-imgsep--single .ps-uxb-imgsep__media { display: block; width: fit-content; max-width: 100%; }
+.ps-uxb-imgsep--single.ps-uxb-imgsep--align-center .ps-uxb-imgsep__media { display: block; text-align: center; }
+.ps-uxb-imgsep--single.ps-uxb-imgsep--align-center .ps-uxb-imgsep__media { margin-inline: auto; }
+.ps-uxb-imgsep--single.ps-uxb-imgsep--align-center .ps-uxb-imgsep__image { margin: 0 auto; }
+.ps-uxb-imgsep--single.ps-uxb-imgsep--align-right .ps-uxb-imgsep__media { margin-left: auto; margin-right: 0; }
+.ps-uxb-imgsep--align-left .ps-uxb-imgsep__line:first-child,
+.ps-uxb-imgsep--align-right .ps-uxb-imgsep__line:last-child { display: none; }
+.ps-uxb-imgsep--line-double .ps-uxb-imgsep__line { border-top-width: 3px; }
+.ps-uxb-imgsep__fallback { display: block; width: var(--ps-is-width); height: var(--ps-is-height); max-width: 100%; border-radius: 999px; background: linear-gradient(135deg, var(--ps-is-line), rgba(68, 96, 132, .65)); }
+.ps-uxb-imgsep--single .ps-uxb-imgsep__fallback { height: max(10px, min(var(--ps-is-height), 40px)); }
+.ps-uxb-imgsep__pattern { display: block; width: 100%; height: var(--ps-is-height); background-repeat: repeat-x; background-position: center; background-size: auto var(--ps-is-height); opacity: var(--ps-is-opacity); }
+.ps-uxb-imgsep__pattern--fallback { background-image: repeating-linear-gradient(90deg, var(--ps-is-line) 0 18px, transparent 18px 32px); }
+
+.ps-uxb-imgsep--placeholder { padding: 18px; border: 1px dashed rgba(0, 0, 0, .2); border-radius: 8px; text-align: center; font-size: 13px; color: rgba(0, 0, 0, .5); }

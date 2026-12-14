@@ -1,0 +1,85 @@
+/* PS Boost Elements for UX Builder — Advanced Heading */
+
+.ps-uxb-heading { --ps-hd-size: 40px; --ps-hd-weight: 700; --ps-hd-accent: #446084; --ps-hd-accent-2: #7c5cff; }
+.ps-uxb-heading--align-center { text-align: center; }
+.ps-uxb-heading--align-right { text-align: right; }
+.ps-uxb-heading__subtitle { display: block; margin-bottom: .5em; color: var(--ps-hd-accent); font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.ps-uxb-heading__title { margin: 0; font-size: var(--ps-hd-size); font-weight: var(--ps-hd-weight); line-height: 1.2; color: var(--ps-hd-color, inherit); }
+.ps-uxb-heading__fancy { --ps-fx-color: var(--ps-hd-accent); position: relative; display: inline-block; color: var(--ps-hd-accent); }
+.ps-uxb-heading__fancy--gradient { background-image: linear-gradient(90deg, var(--ps-hd-accent), var(--ps-hd-accent-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.ps-uxb-heading__fancy--outline { color: transparent; -webkit-text-stroke: .025em var(--ps-hd-accent); }
+.ps-uxb-heading__fancy--highlight { color: inherit; }
+.ps-uxb-heading__fancy--underline { color: inherit; }
+
+/* Text effects: attach the marker and underline to inline text fragments. */
+.ps-uxb-heading__line.ps-uxb-text-fx,
+.ps-uxb-heading__fancy.ps-uxb-text-fx {
+	display: inline;
+	vertical-align: baseline;
+	-webkit-box-decoration-break: clone;
+	box-decoration-break: clone;
+}
+
+.ps-uxb-heading__line.ps-uxb-text-fx--highlight,
+.ps-uxb-heading__fancy.ps-uxb-text-fx--highlight {
+	--ps-fx-color: var(--ps-hd-accent, #446084);
+	--ps-fx-highlight-color: #dfe6ef;
+	padding: 0 .1em .04em;
+	background-image: linear-gradient(var(--ps-fx-highlight-color), var(--ps-fx-highlight-color));
+	background-position: 0 88%;
+	background-repeat: no-repeat;
+	background-size: 0 .55em;
+	transition: background-size var(--ps-anim-duration, 700ms) var(--ps-anim-easing, ease-out);
+}
+
+@supports (background: color-mix(in srgb, #000 50%, #fff)) {
+	.ps-uxb-heading__line.ps-uxb-text-fx--highlight,
+	.ps-uxb-heading__fancy.ps-uxb-text-fx--highlight {
+		--ps-fx-highlight-color: color-mix(in srgb, var(--ps-fx-color, #446084) 24%, #fff 76%);
+	}
+}
+
+.ps-uxb-heading__line.ps-uxb-text--run.ps-uxb-text-fx--highlight,
+.ps-uxb-heading__fancy.ps-uxb-text--run.ps-uxb-text-fx--highlight {
+	background-size: 100% .55em;
+}
+
+.ps-uxb-heading__line.ps-uxb-text-fx--underline-draw,
+.ps-uxb-heading__fancy.ps-uxb-text-fx--underline-draw {
+	--ps-fx-color: var(--ps-hd-accent, #446084);
+	padding: 0 .05em .16em;
+	background-image: linear-gradient(var(--ps-fx-color, currentColor), var(--ps-fx-color, currentColor));
+	background-position: 0 100%;
+	background-repeat: no-repeat;
+	background-size: 0 .1em;
+	border-radius: 999px;
+	transition: background-size var(--ps-anim-duration, 700ms) var(--ps-anim-easing, ease-out);
+}
+
+.ps-uxb-heading__line.ps-uxb-text--run.ps-uxb-text-fx--underline-draw,
+.ps-uxb-heading__fancy.ps-uxb-text--run.ps-uxb-text-fx--underline-draw {
+	background-size: 100% .1em;
+}
+
+.ps-uxb-heading__divider { display: block; width: 60px; height: 4px; margin-top: .7em; border-radius: 4px; background: var(--ps-hd-accent); }
+.ps-uxb-heading--divider-double .ps-uxb-heading__divider { width: 90px; background: linear-gradient(90deg, var(--ps-hd-accent) 0 34%, transparent 34% 44%, var(--ps-hd-accent-2) 44% 100%); }
+.ps-uxb-heading--align-center .ps-uxb-heading__divider { margin-left: auto; margin-right: auto; }
+.ps-uxb-heading--align-right .ps-uxb-heading__divider { margin-left: auto; }
+.ps-uxb-heading__desc { margin-top: .8em; opacity: .85; }
+.ps-uxb-heading__desc p:last-child { margin-bottom: 0; }
+
+/* Rotator */
+.ps-uxb-rotator { position: relative; display: inline-grid; vertical-align: bottom; overflow: hidden; }
+.ps-uxb-rotator__item { grid-area: 1 / 1; opacity: 0; transition: opacity .4s ease, transform .4s cubic-bezier(.16, 1, .3, 1); }
+.ps-uxb-rotator__item.is-active { opacity: 1; transform: none; }
+.ps-uxb-rotator--slide .ps-uxb-rotator__item { transform: translateY(100%); }
+.ps-uxb-rotator--slide .ps-uxb-rotator__item.is-active { transform: none; }
+.ps-uxb-rotator--slide .ps-uxb-rotator__item.is-leaving { transform: translateY(-100%); opacity: 0; }
+.ps-uxb-rotator--flip .ps-uxb-rotator__item { transform: rotateX(-90deg); transform-origin: bottom; }
+.ps-uxb-rotator--flip .ps-uxb-rotator__item.is-active { transform: none; }
+.ps-uxb-rotator--flip .ps-uxb-rotator__item.is-leaving { transform: rotateX(90deg); opacity: 0; }
+.ps-uxb-rotator--fade .ps-uxb-rotator__item { transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+	.ps-uxb-rotator__item { transition: none; }
+}

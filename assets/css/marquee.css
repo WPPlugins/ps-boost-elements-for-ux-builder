@@ -1,0 +1,32 @@
+.ps-uxb-marquee { display: flex; min-width: 0; height: var(--ps-marquee-height, 56px); overflow: hidden; align-items: stretch; border-radius: var(--ps-marquee-radius, 0); background: var(--ps-marquee-bg, transparent); color: var(--ps-marquee-color, inherit); }
+.ps-uxb-marquee__label { display: flex; align-items: center; gap: 8px; flex: 0 0 auto; padding: var(--ps-marquee-padding, 12px) 18px; background: var(--ps-marquee-accent, var(--primary-color, #446084)); color: #fff; font-size: var(--ps-marquee-size, 16px); font-weight: 700; white-space: nowrap; }
+.ps-uxb-marquee__label .icon { margin: 0; }
+.ps-uxb-marquee__viewport { position: relative; flex: 1 1 auto; min-width: 0; height: 100%; overflow: hidden; padding: var(--ps-marquee-padding, 12px) 0; }
+.ps-uxb-marquee.has-fade-edge .ps-uxb-marquee__viewport { -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
+.ps-uxb-marquee--vertical.has-fade-edge .ps-uxb-marquee__viewport { -webkit-mask-image: linear-gradient(180deg, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(180deg, transparent, #000 6%, #000 94%, transparent); }
+.ps-uxb-marquee__track { display: flex; width: max-content; height: 100%; animation: ps-uxb-marquee-x var(--ps-marquee-duration, 30s) linear infinite; }
+.ps-uxb-marquee__group { display: flex; height: 100%; align-items: center; flex: 0 0 auto; gap: var(--ps-marquee-gap, 40px); padding-right: var(--ps-marquee-gap, 40px); }
+.ps-uxb-marquee__item { display: inline-flex; align-items: center; flex: 0 0 auto; white-space: nowrap; font-size: var(--ps-marquee-size, 16px); font-weight: var(--ps-marquee-weight, 600); }
+.ps-uxb-marquee.is-uppercase .ps-uxb-marquee__item { text-transform: uppercase; letter-spacing: .04em; }
+.ps-uxb-marquee__link { color: inherit; text-decoration: none; }
+.ps-uxb-marquee__link:hover { color: var(--ps-marquee-accent, var(--primary-color, #446084)); text-decoration: underline; }
+.ps-uxb-marquee__separator { display: inline-block; margin: 0 calc(var(--ps-marquee-gap, 40px) / 2); color: var(--ps-marquee-accent, var(--primary-color, #446084)); }
+.ps-uxb-marquee--sep-dot .ps-uxb-marquee__separator::before { content: '\25CF'; font-size: .5em; vertical-align: middle; }
+.ps-uxb-marquee--sep-slash .ps-uxb-marquee__separator::before { content: '/'; }
+.ps-uxb-marquee--sep-star .ps-uxb-marquee__separator::before { content: '\2731'; font-size: .8em; }
+.ps-uxb-marquee--sep-line .ps-uxb-marquee__separator::before { display: block; width: 26px; height: 1px; background: currentColor; content: ''; }
+.ps-uxb-marquee--sep-none .ps-uxb-marquee__separator { display: none; }
+.ps-uxb-marquee__item--image img { display: block; width: auto; max-width: var(--ps-marquee-image-width, 160px); height: calc(var(--ps-marquee-height, 56px) - 12px); object-fit: contain; }
+.ps-uxb-marquee--fit-cover .ps-uxb-marquee__item--image img { max-width: none; object-fit: cover; }
+.ps-uxb-marquee.is-reversed .ps-uxb-marquee__track { animation-direction: reverse; }
+.ps-uxb-marquee.is-pause-on-hover:hover .ps-uxb-marquee__track { animation-play-state: paused; }
+.ps-uxb-marquee--vertical { display: block; padding: 0 16px; }
+.ps-uxb-marquee--vertical .ps-uxb-marquee__label { height: 28px; padding: 0; background: transparent; color: inherit; }
+.ps-uxb-marquee--vertical .ps-uxb-marquee__viewport { height: calc(100% - 28px); }
+.ps-uxb-marquee--vertical .ps-uxb-marquee__track { width: 100%; height: max-content; display: block; animation-name: ps-uxb-marquee-y; }
+.ps-uxb-marquee--vertical .ps-uxb-marquee__group { display: flex; width: 100%; height: auto; flex-direction: column; align-items: flex-start; gap: var(--ps-marquee-gap, 40px); padding: 0 0 var(--ps-marquee-gap, 40px); }
+.ps-uxb-marquee--vertical .ps-uxb-marquee__item { width: 100%; }
+.ps-uxb-marquee--vertical .ps-uxb-marquee__separator { margin-left: auto; }
+@keyframes ps-uxb-marquee-x { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@keyframes ps-uxb-marquee-y { from { transform: translateY(0); } to { transform: translateY(-50%); } }
+@media (prefers-reduced-motion: reduce) { .ps-uxb-marquee__track { animation-play-state: paused; } }

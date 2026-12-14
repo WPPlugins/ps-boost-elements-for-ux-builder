@@ -1,0 +1,11 @@
+/* PS Boost Elements for UX Builder — Dual Color Heading */
+
+.ps-uxb-dualheading { --ps-dh-size: 38px; margin: 0; font-size: var(--ps-dh-size); line-height: 1.2; }
+.ps-uxb-dualheading--align-center { text-align: center; }
+.ps-uxb-dualheading--align-right { text-align: right; }
+.ps-uxb-dualheading__part--1 { color: var(--ps-dh-color-1); font-weight: var(--ps-dh-weight-1); }
+.ps-uxb-dualheading__part--2 { color: var(--ps-dh-color-2); font-weight: var(--ps-dh-weight-2); }
+.ps-uxb-dualheading--inline .ps-uxb-dualheading__part--2 { margin-left: 0; }
+.ps-uxb-dualheading--stack .ps-uxb-dualheading__part { display: block; }
+.ps-uxb-dualheading--stack .ps-uxb-dualheading__part--2 { margin-left: 0; }
+.ps-uxb-dualheading__sep { margin: 0 .35em; color: var(--ps-dh-color-2); font-size: .82em; opacity: .78; }

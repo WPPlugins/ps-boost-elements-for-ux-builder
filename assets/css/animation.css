@@ -1,0 +1,34 @@
+/* PS Boost Elements for UX Builder — Animation Engine */
+
+html.ps-uxb-js .ps-uxb-anim--pending {
+	opacity: 0;
+	will-change: opacity, transform;
+}
+
+.ps-uxb-anim--run {
+	animation-duration: var(--ps-anim-duration, 700ms);
+	animation-delay: var(--ps-anim-delay, 0ms);
+	animation-timing-function: var(--ps-anim-easing, ease-out);
+	animation-fill-mode: both;
+}
+
+.ps-uxb-anim--run[data-ps-anim="fade"]         { animation-name: psUxbFade; }
+.ps-uxb-anim--run[data-ps-anim="fade-up"]      { animation-name: psUxbFadeUp; }
+.ps-uxb-anim--run[data-ps-anim="fade-down"]    { animation-name: psUxbFadeDown; }
+.ps-uxb-anim--run[data-ps-anim="fade-left"]    { animation-name: psUxbFadeLeft; }
+.ps-uxb-anim--run[data-ps-anim="fade-right"]   { animation-name: psUxbFadeRight; }
+.ps-uxb-anim--run[data-ps-anim="slide-up"]     { animation-name: psUxbSlideUp; }
+.ps-uxb-anim--run[data-ps-anim="slide-down"]   { animation-name: psUxbSlideDown; }
+.ps-uxb-anim--run[data-ps-anim="slide-left"]   { animation-name: psUxbSlideLeft; }
+.ps-uxb-anim--run[data-ps-anim="slide-right"]  { animation-name: psUxbSlideRight; }
+.ps-uxb-anim--run[data-ps-anim="zoom-in"]      { animation-name: psUxbZoomIn; }
+.ps-uxb-anim--run[data-ps-anim="zoom-out"]     { animation-name: psUxbZoomOut; }
+.ps-uxb-anim--run[data-ps-anim="flip-x"]       { animation-name: psUxbFlipX; }
+.ps-uxb-anim--run[data-ps-anim="flip-y"]       { animation-name: psUxbFlipY; }
+.ps-uxb-anim--run[data-ps-anim="rotate-in"]    { animation-name: psUxbRotateIn; }
+.ps-uxb-anim--run[data-ps-anim="rotate-left"]  { animation-name: psUxbRotateLeft; }
+.ps-uxb-anim--run[data-ps-anim="rotate-right"] { animation-name: psUxbRotateRight; }
+.ps-uxb-anim--run[data-ps-anim="bounce-in"]    { animation-name: psUxbBounceIn; }
+.ps-uxb-anim--run[data-ps-anim="bounce-up"]    { animation-name: psUxbBounceUp; }
+.ps-uxb-anim--run[data-ps-anim="blur-in"]      { animation-name: psUxbBlurIn; }
+.ps-uxb-anim--run[data-ps-anim="skew-in"]      { animation-name: psUxbSkewIn; }

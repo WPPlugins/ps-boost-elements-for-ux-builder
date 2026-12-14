@@ -1,0 +1,111 @@
+/* PS Boost Elements for UX Builder — nền tảng hiển thị dùng chung */
+
+.ps-uxb-error,
+.ps-uxb-post,
+.ps-uxb-progress,
+.ps-uxb-circle,
+.ps-uxb-stat,
+.ps-uxb-chart,
+.ps-uxb-tabs,
+.ps-uxb-infocircle,
+.ps-uxb-flip,
+.ps-uxb-timeline,
+.ps-uxb-heading,
+.ps-uxb-dualheading,
+.ps-uxb-ticker,
+.ps-uxb-pricing,
+.ps-uxb-ibanner,
+.ps-uxb-infobox,
+.ps-uxb-highlight,
+.ps-uxb-dualbtn,
+.ps-uxb-ribbon,
+.ps-uxb-expandable,
+.ps-uxb-modal,
+.ps-uxb-clink-wrap,
+.ps-uxb-separator,
+.ps-uxb-imgsep,
+.ps-uxb-carousel,
+.ps-uxb-newswidget {
+	box-sizing: border-box;
+}
+
+.ps-uxb-error *,
+.ps-uxb-post *,
+.ps-uxb-progress *,
+.ps-uxb-circle *,
+.ps-uxb-stat *,
+.ps-uxb-chart *,
+.ps-uxb-tabs *,
+.ps-uxb-infocircle *,
+.ps-uxb-flip *,
+.ps-uxb-timeline *,
+.ps-uxb-heading *,
+.ps-uxb-dualheading *,
+.ps-uxb-ticker *,
+.ps-uxb-pricing *,
+.ps-uxb-ibanner *,
+.ps-uxb-infobox *,
+.ps-uxb-highlight *,
+.ps-uxb-dualbtn *,
+.ps-uxb-ribbon *,
+.ps-uxb-expandable *,
+.ps-uxb-modal *,
+.ps-uxb-clink-wrap *,
+.ps-uxb-separator *,
+.ps-uxb-imgsep *,
+.ps-uxb-carousel *,
+.ps-uxb-newswidget * {
+	box-sizing: inherit;
+}
+
+/* Giữ khoảng thở đồng nhất khi element được đặt liên tiếp trong một cột. */
+.ps-uxb-post-heading {
+	margin-top: 1.75rem;
+	margin-bottom: 1rem;
+	color: var(--ps-post-title, #152238);
+	font-size: clamp(1.05rem, 1.8vw, 1.25rem);
+	letter-spacing: -.01em;
+}
+
+.ps-uxb-post-heading:first-child { margin-top: 0; }
+
+.ps-uxb-post__title,
+.ps-uxb-timeline__title,
+.ps-uxb-pricing__title,
+.ps-uxb-infobox__title,
+.ps-uxb-highlight__title,
+.ps-uxb-modal__title {
+	letter-spacing: -.015em;
+}
+
+.ps-uxb-post__thumb,
+.ps-uxb-post__thumb img,
+.ps-uxb-post__image {
+		backface-visibility: hidden;
+}
+
+.ps-uxb-post__thumb img,
+.ps-uxb-post__image {
+		will-change: transform;
+}
+
+.ps-uxb-post-empty {
+	background: rgba(68, 96, 132, .035);
+	color: #667085;
+}
+
+.ps-uxb-post__more,
+.ps-uxb-infobox__button,
+.ps-uxb-pricing__button,
+.ps-uxb-clink {
+		-webkit-tap-highlight-color: transparent;
+}
+
+@media (max-width: 767px) {
+	.ps-uxb-post-heading { margin-top: 1.35rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.ps-uxb-post__thumb img,
+	.ps-uxb-post__image { will-change: auto; }
+}
